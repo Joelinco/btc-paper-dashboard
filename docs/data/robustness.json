@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-07T08:00:26.499500+00:00",
+  "updated": "2026-12-08T10:54:00.275136+00:00",
   "verdict": "PROMISING",
   "checks_passed": 6,
   "checks_total": 6,
   "full_history": {
-    "return_pct": 155.99,
+    "return_pct": 162.89,
     "max_drawdown_pct": -28.91,
     "trades": 13,
-    "buy_hold_pct": 1074.92,
+    "buy_hold_pct": 1158.09,
     "win_rate_pct": 53.85
   },
   "scores": {
@@ -19,8 +19,8 @@
   "yearly": [
     {
       "period": "2019",
-      "return_pct": 20.76,
-      "max_drawdown_pct": -22.77,
+      "return_pct": 24.01,
+      "max_drawdown_pct": -22.9,
       "trades": 2,
       "buy_hold_pct": 89.49,
       "win_rate_pct": 50.0
@@ -78,113 +78,113 @@
       "return_pct": -0.99,
       "max_drawdown_pct": -4.04,
       "trades": 1,
-      "buy_hold_pct": -47.74,
+      "buy_hold_pct": -46.61,
       "win_rate_pct": 0.0
     }
   ],
   "rolling": [
     {
       "period": "Dec 2018\u2013Dec 2020",
-      "return_pct": 44.46,
-      "max_drawdown_pct": -27.81,
+      "return_pct": 46.01,
+      "max_drawdown_pct": -27.93,
       "trades": 4,
-      "buy_hold_pct": 391.49,
+      "buy_hold_pct": 394.73,
       "win_rate_pct": 50.0
     },
     {
       "period": "Jun 2019\u2013Jun 2021",
-      "return_pct": 67.32,
+      "return_pct": 67.61,
       "max_drawdown_pct": -28.91,
       "trades": 4,
-      "buy_hold_pct": 410.56,
+      "buy_hold_pct": 373.59,
       "win_rate_pct": 50.0
     },
     {
       "period": "Dec 2019\u2013Dec 2021",
-      "return_pct": 77.17,
+      "return_pct": 73.12,
       "max_drawdown_pct": -28.91,
       "trades": 3,
-      "buy_hold_pct": 645.05,
+      "buy_hold_pct": 565.21,
       "win_rate_pct": 66.67
     },
     {
       "period": "Jun 2020\u2013Jun 2022",
-      "return_pct": 78.22,
-      "max_drawdown_pct": -28.91,
+      "return_pct": 80.01,
+      "max_drawdown_pct": -29.07,
       "trades": 2,
-      "buy_hold_pct": 203.4,
+      "buy_hold_pct": 210.4,
       "win_rate_pct": 100.0
     },
     {
       "period": "Dec 2020\u2013Dec 2022",
-      "return_pct": 29.18,
-      "max_drawdown_pct": -22.48,
+      "return_pct": 27.77,
+      "max_drawdown_pct": -22.2,
       "trades": 2,
-      "buy_hold_pct": -9.47,
+      "buy_hold_pct": -10.66,
       "win_rate_pct": 100.0
     },
     {
       "period": "Jun 2021\u2013Jun 2023",
-      "return_pct": -2.05,
+      "return_pct": -2.0,
       "max_drawdown_pct": -14.06,
       "trades": 3,
-      "buy_hold_pct": -26.5,
+      "buy_hold_pct": -23.65,
       "win_rate_pct": 66.67
     },
     {
       "period": "Dec 2021\u2013Dec 2023",
-      "return_pct": 7.32,
+      "return_pct": 9.07,
       "max_drawdown_pct": -6.17,
       "trades": 3,
-      "buy_hold_pct": -18.68,
+      "buy_hold_pct": -14.99,
       "win_rate_pct": 66.67
     },
     {
       "period": "Jun 2022\u2013Jun 2024",
-      "return_pct": 32.29,
+      "return_pct": 33.78,
       "max_drawdown_pct": -9.37,
       "trades": 3,
-      "buy_hold_pct": 130.41,
+      "buy_hold_pct": 135.76,
       "win_rate_pct": 66.67
     },
     {
       "period": "Dec 2022\u2013Dec 2024",
-      "return_pct": 29.95,
+      "return_pct": 31.2,
       "max_drawdown_pct": -16.33,
       "trades": 6,
-      "buy_hold_pct": 460.34,
+      "buy_hold_pct": 481.08,
       "win_rate_pct": 50.0
     },
     {
       "period": "Jun 2023\u2013Jun 2025",
-      "return_pct": 28.05,
+      "return_pct": 29.49,
       "max_drawdown_pct": -16.33,
       "trades": 6,
-      "buy_hold_pct": 288.63,
-      "win_rate_pct": 50.0
+      "buy_hold_pct": 306.93,
+      "win_rate_pct": 66.67
     },
     {
       "period": "Dec 2023\u2013Dec 2025",
-      "return_pct": 11.52,
-      "max_drawdown_pct": -14.24,
+      "return_pct": 9.88,
+      "max_drawdown_pct": -14.01,
       "trades": 5,
-      "buy_hold_pct": 122.5,
+      "buy_hold_pct": 108.92,
       "win_rate_pct": 60.0
     },
     {
       "period": "Jun 2024\u2013Jun 2026",
-      "return_pct": -2.45,
+      "return_pct": -2.62,
       "max_drawdown_pct": -11.3,
       "trades": 5,
-      "buy_hold_pct": -9.07,
+      "buy_hold_pct": -10.16,
       "win_rate_pct": 40.0
     },
     {
       "period": "Dec 2024\u2013Dec 2026",
-      "return_pct": -3.85,
-      "max_drawdown_pct": -7.13,
+      "return_pct": -3.51,
+      "max_drawdown_pct": -7.21,
       "trades": 3,
-      "buy_hold_pct": -46.39,
+      "buy_hold_pct": -53.07,
       "win_rate_pct": 33.33
     }
   ],
@@ -193,248 +193,248 @@
       "test": "Normal",
       "fee_pct": 0.1,
       "slippage_pct": 0.05,
-      "return_pct": 155.99,
+      "return_pct": 162.89,
       "max_drawdown_pct": -28.91,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 53.85
     },
     {
       "test": "Double costs",
       "fee_pct": 0.2,
       "slippage_pct": 0.1,
-      "return_pct": 153.08,
+      "return_pct": 159.89,
       "max_drawdown_pct": -28.9,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 46.15
     },
     {
       "test": "Severe costs",
       "fee_pct": 0.3,
       "slippage_pct": 0.2,
-      "return_pct": 149.26,
+      "return_pct": 155.95,
       "max_drawdown_pct": -28.88,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 46.15
     }
   ],
   "sensitivity": [
     {
       "settings": "EMA 40/180, band 1%",
-      "return_pct": 156.73,
+      "return_pct": 152.28,
       "max_drawdown_pct": -34.08,
-      "trades": 16,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 43.75
+      "trades": 17,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 41.18
     },
     {
       "settings": "EMA 40/180, band 2%",
-      "return_pct": 184.68,
+      "return_pct": 179.74,
       "max_drawdown_pct": -29.94,
-      "trades": 13,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 53.85
+      "trades": 14,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 50.0
     },
     {
       "settings": "EMA 40/180, band 3%",
-      "return_pct": 177.56,
+      "return_pct": 176.42,
       "max_drawdown_pct": -29.94,
-      "trades": 12,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 58.33
+      "trades": 13,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 53.85
     },
     {
       "settings": "EMA 40/200, band 1%",
-      "return_pct": 185.49,
+      "return_pct": 185.9,
       "max_drawdown_pct": -29.94,
-      "trades": 15,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 46.67
+      "trades": 16,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 43.75
     },
     {
       "settings": "EMA 40/200, band 2%",
-      "return_pct": 172.62,
+      "return_pct": 172.83,
       "max_drawdown_pct": -29.94,
-      "trades": 13,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 46.15
+      "trades": 14,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 42.86
     },
     {
       "settings": "EMA 40/200, band 3%",
-      "return_pct": 178.31,
+      "return_pct": 177.13,
       "max_drawdown_pct": -29.94,
-      "trades": 12,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 50.0
+      "trades": 13,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 46.15
     },
     {
       "settings": "EMA 40/220, band 1%",
-      "return_pct": 173.83,
+      "return_pct": 169.66,
       "max_drawdown_pct": -31.79,
-      "trades": 14,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 50.0
+      "trades": 15,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 46.67
     },
     {
       "settings": "EMA 40/220, band 2%",
-      "return_pct": 169.27,
+      "return_pct": 163.0,
       "max_drawdown_pct": -31.94,
-      "trades": 13,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 53.85
+      "trades": 15,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 46.67
     },
     {
       "settings": "EMA 40/220, band 3%",
-      "return_pct": 166.17,
+      "return_pct": 163.14,
       "max_drawdown_pct": -31.94,
-      "trades": 13,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 53.85
+      "trades": 14,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 50.0
     },
     {
       "settings": "EMA 50/180, band 1%",
-      "return_pct": 155.82,
+      "return_pct": 160.45,
       "max_drawdown_pct": -31.7,
       "trades": 16,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 43.75
     },
     {
       "settings": "EMA 50/180, band 2%",
-      "return_pct": 180.34,
+      "return_pct": 185.43,
       "max_drawdown_pct": -29.37,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 53.85
     },
     {
       "settings": "EMA 50/180, band 3%",
-      "return_pct": 176.95,
+      "return_pct": 181.97,
       "max_drawdown_pct": -29.37,
       "trades": 12,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 58.33
     },
     {
       "settings": "EMA 50/200, band 1%",
-      "return_pct": 161.48,
+      "return_pct": 168.73,
       "max_drawdown_pct": -28.91,
       "trades": 15,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 46.67
     },
     {
       "settings": "EMA 50/200, band 2%",
-      "return_pct": 155.99,
+      "return_pct": 162.89,
       "max_drawdown_pct": -28.91,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 53.85
     },
     {
       "settings": "EMA 50/200, band 3%",
-      "return_pct": 161.32,
+      "return_pct": 166.84,
       "max_drawdown_pct": -28.91,
       "trades": 12,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 58.33
     },
     {
       "settings": "EMA 50/220, band 1%",
-      "return_pct": 161.82,
+      "return_pct": 164.35,
       "max_drawdown_pct": -30.1,
       "trades": 14,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 50.0
     },
     {
       "settings": "EMA 50/220, band 2%",
-      "return_pct": 157.51,
+      "return_pct": 157.87,
       "max_drawdown_pct": -30.26,
-      "trades": 13,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 53.85
+      "trades": 14,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 50.0
     },
     {
       "settings": "EMA 50/220, band 3%",
-      "return_pct": 154.55,
+      "return_pct": 159.33,
       "max_drawdown_pct": -30.26,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 53.85
     },
     {
       "settings": "EMA 60/180, band 1%",
-      "return_pct": 148.92,
+      "return_pct": 153.7,
       "max_drawdown_pct": -33.35,
       "trades": 16,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 43.75
     },
     {
       "settings": "EMA 60/180, band 2%",
-      "return_pct": 172.74,
+      "return_pct": 177.98,
       "max_drawdown_pct": -29.36,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 53.85
     },
     {
       "settings": "EMA 60/180, band 3%",
-      "return_pct": 169.44,
+      "return_pct": 174.61,
       "max_drawdown_pct": -29.36,
       "trades": 12,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 58.33
     },
     {
       "settings": "EMA 60/200, band 1%",
-      "return_pct": 168.99,
+      "return_pct": 173.61,
       "max_drawdown_pct": -29.36,
       "trades": 15,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 46.67
     },
     {
       "settings": "EMA 60/200, band 2%",
-      "return_pct": 163.37,
+      "return_pct": 167.76,
       "max_drawdown_pct": -29.36,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 53.85
     },
     {
       "settings": "EMA 60/200, band 3%",
-      "return_pct": 168.86,
+      "return_pct": 173.37,
       "max_drawdown_pct": -29.36,
       "trades": 12,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 58.33
     },
     {
       "settings": "EMA 60/220, band 1%",
-      "return_pct": 161.47,
+      "return_pct": 162.7,
       "max_drawdown_pct": -30.08,
       "trades": 13,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 46.15
     },
     {
       "settings": "EMA 60/220, band 2%",
-      "return_pct": 157.83,
+      "return_pct": 156.91,
       "max_drawdown_pct": -30.08,
-      "trades": 12,
-      "buy_hold_pct": 1074.92,
-      "win_rate_pct": 50.0
+      "trades": 13,
+      "buy_hold_pct": 1158.09,
+      "win_rate_pct": 46.15
     },
     {
       "settings": "EMA 60/220, band 3%",
-      "return_pct": 154.87,
+      "return_pct": 158.38,
       "max_drawdown_pct": -30.08,
       "trades": 12,
-      "buy_hold_pct": 1074.92,
+      "buy_hold_pct": 1158.09,
       "win_rate_pct": 50.0
     }
   ],
