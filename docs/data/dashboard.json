@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-08T10:53:43.822072+00:00",
-  "latest_candle": "2026-12-07T00:00:00+00:00",
+  "updated": "2026-12-09T11:13:08.998485+00:00",
+  "latest_candle": "2026-12-08T00:00:00+00:00",
   "equity": 990.08,
   "cash": 990.08,
   "position_value": 0.0,
   "btc_quantity": 0.0,
-  "btc_price": 47428.06,
+  "btc_price": 47328.08,
   "profit": -9.92,
   "return_pct": -0.99,
   "signal": "WAIT",
   "allocation_pct": 25,
-  "ema50": 65014.31,
-  "ema200": 72401.87,
-  "price_vs_ema200_pct": -34.49,
+  "ema50": 64320.73,
+  "ema200": 72152.38,
+  "price_vs_ema200_pct": -34.41,
   "history": [
     {
       "date": "2026-08-17",
@@ -464,6 +464,10 @@
     },
     {
       "date": "2026-12-07",
+      "value": 990.08
+    },
+    {
+      "date": "2026-12-08",
       "value": 990.08
     }
   ],
