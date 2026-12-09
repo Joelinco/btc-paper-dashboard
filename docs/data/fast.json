@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T01:53:22.762933+00:00",
+  "updated": "2026-12-09T17:57:25.755464+00:00",
   "signal": "WAIT",
   "equity": 1015.98,
   "cash": 1015.98,
   "position_value": 0.0,
   "btc_quantity": 0.0,
-  "btc_price": 47328.08,
+  "btc_price": 50577.87,
   "profit": 15.98,
   "return_pct": 1.6,
   "allocation_pct": 25,
@@ -2717,6 +2717,22 @@
     {
       "date": "2026-12-08T20:00:00+00:00",
       "value": 1015.98
+    },
+    {
+      "date": "2026-12-09T00:00:00+00:00",
+      "value": 1015.98
+    },
+    {
+      "date": "2026-12-09T04:00:00+00:00",
+      "value": 1015.98
+    },
+    {
+      "date": "2026-12-09T08:00:00+00:00",
+      "value": 1015.98
+    },
+    {
+      "date": "2026-12-09T12:00:00+00:00",
+      "value": 1015.98
     }
   ],
   "trades": [
@@ -2924,7 +2940,7 @@
       "max_drawdown_pct": -4.76,
       "trades": 27,
       "win_rate_pct": 29.63,
-      "trades_per_year": 28.9,
+      "trades_per_year": 28.8,
       "average_win_pct": 3.88,
       "average_loss_pct": -1.58,
       "largest_win_pct": 16.84,
