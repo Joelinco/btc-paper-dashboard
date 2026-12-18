@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T05:28:18.784454+00:00",
+  "updated": "2026-12-18T15:03:23.738306+00:00",
   "signal": "WAIT",
   "equity": 1015.98,
   "cash": 1015.98,
   "position_value": 0.0,
   "btc_quantity": 0.0,
-  "btc_price": 44743.2,
+  "btc_price": 44534.72,
   "profit": 15.98,
   "return_pct": 1.6,
   "allocation_pct": 25,
@@ -2937,6 +2937,14 @@
     {
       "date": "2026-12-18T00:00:00+00:00",
       "value": 1015.98
+    },
+    {
+      "date": "2026-12-18T04:00:00+00:00",
+      "value": 1015.98
+    },
+    {
+      "date": "2026-12-18T08:00:00+00:00",
+      "value": 1015.98
     }
   ],
   "trades": [
@@ -3027,17 +3035,17 @@
   ],
   "paper_only": true,
   "historical": {
-    "return_pct": 70.49,
+    "return_pct": 69.0,
     "max_drawdown_pct": -9.6,
     "trades": 247,
     "win_rate_pct": 35.63,
     "trades_per_year": 30.9,
-    "average_win_pct": 7.6,
+    "average_win_pct": 7.55,
     "average_loss_pct": -2.76,
     "largest_win_pct": 33.69,
     "largest_loss_pct": -11.51,
-    "expectancy_pct": 0.93,
-    "profit_factor": 1.52
+    "expectancy_pct": 0.91,
+    "profit_factor": 1.51
   },
   "yearly": [
     {
@@ -3170,16 +3178,16 @@
     },
     {
       "settings": "EMA 8/40, breakout 12",
-      "return_pct": 71.49,
+      "return_pct": 70.03,
       "max_drawdown_pct": -14.64,
       "trades": 246,
       "win_rate_pct": 39.43,
       "trades_per_year": 30.8,
-      "average_win_pct": 7.04,
+      "average_win_pct": 7.0,
       "average_loss_pct": -3.03,
       "largest_win_pct": 35.07,
       "largest_loss_pct": -12.93,
-      "expectancy_pct": 0.94,
+      "expectancy_pct": 0.93,
       "profit_factor": 1.51
     },
     {
@@ -3212,17 +3220,17 @@
     },
     {
       "settings": "EMA 8/48, breakout 12",
-      "return_pct": 73.61,
+      "return_pct": 72.12,
       "max_drawdown_pct": -15.17,
       "trades": 237,
       "win_rate_pct": 40.08,
       "trades_per_year": 29.6,
-      "average_win_pct": 7.09,
+      "average_win_pct": 7.05,
       "average_loss_pct": -3.08,
       "largest_win_pct": 35.07,
       "largest_loss_pct": -12.93,
-      "expectancy_pct": 1.0,
-      "profit_factor": 1.54
+      "expectancy_pct": 0.98,
+      "profit_factor": 1.53
     },
     {
       "settings": "EMA 8/48, breakout 16",
@@ -3254,17 +3262,17 @@
     },
     {
       "settings": "EMA 8/64, breakout 12",
-      "return_pct": 97.06,
+      "return_pct": 95.37,
       "max_drawdown_pct": -13.1,
       "trades": 220,
       "win_rate_pct": 41.36,
       "trades_per_year": 27.5,
-      "average_win_pct": 7.36,
+      "average_win_pct": 7.32,
       "average_loss_pct": -2.97,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -11.51,
-      "expectancy_pct": 1.3,
-      "profit_factor": 1.75
+      "expectancy_pct": 1.29,
+      "profit_factor": 1.74
     },
     {
       "settings": "EMA 8/64, breakout 16",
@@ -3296,16 +3304,16 @@
     },
     {
       "settings": "EMA 12/40, breakout 12",
-      "return_pct": 66.47,
+      "return_pct": 65.05,
       "max_drawdown_pct": -13.2,
       "trades": 233,
       "win_rate_pct": 38.2,
       "trades_per_year": 29.1,
-      "average_win_pct": 7.35,
+      "average_win_pct": 7.32,
       "average_loss_pct": -3.02,
       "largest_win_pct": 35.07,
       "largest_loss_pct": -12.93,
-      "expectancy_pct": 0.94,
+      "expectancy_pct": 0.93,
       "profit_factor": 1.5
     },
     {
@@ -3338,17 +3346,17 @@
     },
     {
       "settings": "EMA 12/48, breakout 12",
-      "return_pct": 77.06,
+      "return_pct": 75.54,
       "max_drawdown_pct": -11.75,
       "trades": 225,
       "win_rate_pct": 39.56,
       "trades_per_year": 28.1,
-      "average_win_pct": 7.4,
+      "average_win_pct": 7.36,
       "average_loss_pct": -3.05,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -12.93,
-      "expectancy_pct": 1.08,
-      "profit_factor": 1.59
+      "expectancy_pct": 1.07,
+      "profit_factor": 1.58
     },
     {
       "settings": "EMA 12/48, breakout 16",
@@ -3380,17 +3388,17 @@
     },
     {
       "settings": "EMA 12/64, breakout 12",
-      "return_pct": 101.15,
+      "return_pct": 99.43,
       "max_drawdown_pct": -11.76,
       "trades": 209,
       "win_rate_pct": 42.11,
       "trades_per_year": 26.1,
-      "average_win_pct": 7.33,
+      "average_win_pct": 7.29,
       "average_loss_pct": -2.9,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -8.27,
-      "expectancy_pct": 1.41,
-      "profit_factor": 1.84
+      "expectancy_pct": 1.39,
+      "profit_factor": 1.83
     },
     {
       "settings": "EMA 12/64, breakout 16",
@@ -3422,17 +3430,17 @@
     },
     {
       "settings": "EMA 16/40, breakout 12",
-      "return_pct": 75.25,
+      "return_pct": 73.75,
       "max_drawdown_pct": -10.88,
       "trades": 221,
       "win_rate_pct": 38.91,
       "trades_per_year": 27.6,
-      "average_win_pct": 7.47,
+      "average_win_pct": 7.43,
       "average_loss_pct": -2.99,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -12.93,
-      "expectancy_pct": 1.08,
-      "profit_factor": 1.59
+      "expectancy_pct": 1.07,
+      "profit_factor": 1.58
     },
     {
       "settings": "EMA 16/40, breakout 16",
@@ -3464,17 +3472,17 @@
     },
     {
       "settings": "EMA 16/48, breakout 12",
-      "return_pct": 89.25,
+      "return_pct": 87.63,
       "max_drawdown_pct": -11.23,
       "trades": 212,
       "win_rate_pct": 39.62,
       "trades_per_year": 26.5,
-      "average_win_pct": 7.61,
+      "average_win_pct": 7.57,
       "average_loss_pct": -2.89,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -7.54,
-      "expectancy_pct": 1.27,
-      "profit_factor": 1.73
+      "expectancy_pct": 1.25,
+      "profit_factor": 1.72
     },
     {
       "settings": "EMA 16/48, breakout 16",
@@ -3506,17 +3514,17 @@
     },
     {
       "settings": "EMA 16/64, breakout 12",
-      "return_pct": 99.2,
+      "return_pct": 97.5,
       "max_drawdown_pct": -12.06,
       "trades": 200,
       "win_rate_pct": 41.0,
       "trades_per_year": 25.0,
-      "average_win_pct": 7.59,
+      "average_win_pct": 7.55,
       "average_loss_pct": -2.82,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -8.27,
-      "expectancy_pct": 1.45,
-      "profit_factor": 1.87
+      "expectancy_pct": 1.43,
+      "profit_factor": 1.86
     },
     {
       "settings": "EMA 16/64, breakout 16",
@@ -3536,45 +3544,45 @@
   "cost_tests": [
     {
       "test": "Normal",
-      "return_pct": 70.49,
+      "return_pct": 69.0,
       "max_drawdown_pct": -9.6,
       "trades": 247,
       "win_rate_pct": 35.63,
       "trades_per_year": 30.9,
-      "average_win_pct": 7.6,
+      "average_win_pct": 7.55,
       "average_loss_pct": -2.76,
       "largest_win_pct": 33.69,
       "largest_loss_pct": -11.51,
-      "expectancy_pct": 0.93,
-      "profit_factor": 1.52
+      "expectancy_pct": 0.91,
+      "profit_factor": 1.51
     },
     {
       "test": "Double costs",
-      "return_pct": 41.53,
+      "return_pct": 40.3,
       "max_drawdown_pct": -13.36,
       "trades": 247,
       "win_rate_pct": 33.6,
       "trades_per_year": 30.9,
-      "average_win_pct": 7.73,
+      "average_win_pct": 7.68,
       "average_loss_pct": -2.97,
       "largest_win_pct": 33.29,
       "largest_loss_pct": -11.78,
-      "expectancy_pct": 0.62,
-      "profit_factor": 1.32
+      "expectancy_pct": 0.61,
+      "profit_factor": 1.31
     },
     {
       "test": "Severe costs",
-      "return_pct": 10.49,
+      "return_pct": 9.54,
       "max_drawdown_pct": -19.15,
       "trades": 247,
       "win_rate_pct": 31.58,
       "trades_per_year": 30.9,
-      "average_win_pct": 7.77,
+      "average_win_pct": 7.73,
       "average_loss_pct": -3.26,
       "largest_win_pct": 32.76,
       "largest_loss_pct": -12.13,
-      "expectancy_pct": 0.22,
-      "profit_factor": 1.1
+      "expectancy_pct": 0.21,
+      "profit_factor": 1.09
     }
   ],
   "verdict": "PROMISING",
