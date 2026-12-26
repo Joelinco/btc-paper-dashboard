@@ -1,10 +1,10 @@
 {
-  "cash": 761.9827956123207,
-  "quantity": 0.005037696614388505,
-  "entry_price": 50368.361595,
-  "entry_cost": 253.99426520410688,
-  "pending_order": "SELL",
-  "last_processed": "2026-12-26T00:00:00+00:00",
+  "cash": 1008.5811094789972,
+  "quantity": 0.0,
+  "entry_price": null,
+  "entry_cost": null,
+  "pending_order": null,
+  "last_processed": "2026-12-26T08:00:00+00:00",
   "started_at": "2026-08-18T11:34:25.872601+00:00",
   "trades": [
     {
@@ -96,6 +96,12 @@
       "side": "BUY",
       "price": 50368.36,
       "pnl": null
+    },
+    {
+      "date": "26 Dec 2026 04:00 UTC",
+      "side": "SELL",
+      "price": 48999.61,
+      "pnl": -7.4
     }
   ],
   "equity_history": [
@@ -3218,6 +3224,14 @@
     {
       "date": "2026-12-26T00:00:00+00:00",
       "value": 1008.95
+    },
+    {
+      "date": "2026-12-26T04:00:00+00:00",
+      "value": 1008.58
+    },
+    {
+      "date": "2026-12-26T08:00:00+00:00",
+      "value": 1008.58
     }
   ]
 }
